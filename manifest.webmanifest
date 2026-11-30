@@ -1,0 +1,32 @@
+{
+  "name": "玖玖的小猪乐园启蒙工作台",
+  "short_name": "宝宝启蒙",
+  "description": "0-3 岁宝宝居家早教工作台：打卡、月龄重点、SSS儿歌、亲子口语、绘本、主题启蒙、精细动作、大运动感统、听力词汇、动作指令",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FFFAF7",
+  "theme_color": "#FFF8F0",
+  "lang": "zh-CN",
+  "icons": [
+    {
+      "src": "./icons/icon-192.png?v=2",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.png?v=2",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512-maskable.png?v=2",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
